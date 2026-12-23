@@ -3,25 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Research — Marc-Élie Adaime</title>
-    <meta name="description" content="Research of Marc-Élie Adaime: Arctic paleoecology, plant phylogenetics and diversification, and machine-learning methods for morphological data.">
+    <title>Marc-Élie Adaime | Computational Biology, Evolution &amp; Ecology</title>
     <link rel="stylesheet" href="style.css">
-    <style>
-      .research-areas {
-        column-count: 2;
-        column-width: 19rem;
-        column-gap: 3rem;
-        list-style: disc;
-        margin: 1.25rem 0 0;
-        padding-left: 1.2rem;
-      }
-
-      .research-areas li {
-        break-inside: avoid;
-        margin: 0 0 .6rem;
-        padding-left: .1rem;
-      }
-    </style>
   </head>
 
   <body>
@@ -35,8 +18,8 @@
           <span></span><span></span><span></span>
         </button>
         <ul class="nav-links" id="menu">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="research.html" aria-current="page">Research</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="research.html">Research</a></li>
           <li><a href="publications.html">Publications</a></li>
           <li><a href="cv.html">CV</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -45,64 +28,48 @@
     </header>
 
     <main id="main-content">
-      <section class="hero hero-research">
+      <section class="hero">
         <div class="hero-bg" aria-hidden="true"></div>
         <div class="hero-inner">
-          <h1 style="font-size: clamp(2rem, 4.5vw, 3rem); max-width: 22ch; line-height: 1.15">Recovering evolutionary and ecological history from incomplete records of past and present life</h1>
-          <p class="lead">My research combines computational methods (including phylogenetics and image analysis), evolutionary theory, and paleoecology to reconstruct biodiversity dynamics, trait evolution, and environmental change from the incomplete evidence organisms leave behind, from molecular sequences to the morphology of fossilized plants.</p>
+          <img src="Figures_webpage/Photo_web_MEA.jpeg" alt="Marc-Élie Adaime" class="hero-portrait">
+          <p class="section-label">Postdoctoral Research Fellow at the Smithsonian Institution</p>
+          <h1>Reconstructing evolutionary histories and biodiversity from complex and incomplete biological data</h1>
+          <p>Can we uncover the history and diversity of life from incomplete, noisy, or traditionally underused biological evidence? I develop and apply quantitative approaches, such as phylogenetic methods and image processing techniques, to study the evolution of plant lineages and the responses of ecosystems to environmental change. My research focuses primarily on tropical and polar ecosystems but also includes regional and global analyses of biodiversity across space and through time, with an emphasis on plants. I use many forms of evidence, from molecular sequences and fine-scale phenotypic variation in living and extinct organisms to morphological, anatomical, and physiological information recorded across taxonomic resources, and from biological remains and assemblages preserved in sediments to present-day species distributions. Addressing these questions involves fieldwork, laboratory analysis, and computational modeling.</p>
+
+          <div class="btn-row">
+            <a class="btn btn-primary" href="research.html">Research</a>
+            <a class="btn btn-outline" href="publications.html">Publications</a>
+          </div>
         </div>
       </section>
-      <div class="strata" role="presentation"></div>
+      <hr class="divider">
 
-      <section class="section alt">
+      <section class="news-section" aria-labelledby="news-heading">
         <div class="wrap">
-          <p class="eyebrow">Training &amp; research questions</p>
-          <div class="training-grid" style="display: grid; grid-template-columns: 1.55fr 1fr; gap: 3rem; align-items: stretch; margin-top: 1.6rem">
-            <ul class="timeline">
-              <li>
-                <div class="when">2019, Université Laval, Québec</div>
-                <h3>M.Sc. Quaternary aquatic paleoecology in the Canadian Arctic</h3>
-                <div class="where">Laboratoire de paléoécologie aquatique, Centre d'études nordiques, Département de géographie</div>
-                <p>I began my training in physical geography and Quaternary paleoecology through research on the freshwater ecosystems of Nunavut and Nunavik. For my M.Sc. at the Centre d'études nordiques, I reconstructed the postglacial history of the Fury and Hecla Strait region in Nunavut, in the Canadian Arctic, using lake sediments. We analyzed marine and freshwater diatoms together with geochemical records preserved in the sediments, which allowed us to establish the first chronology of regional deglaciation. This work also helped clarify the history of marine inundation, the onset of glacial isostatic adjustment, and associated changes in relative sea level. It also established the timing of the postglacial marine reconnection between Atlantic and Pacific waters, with important implications for the exchange of marine flora and fauna between the two oceans. I have remained active in Arctic research through field expeditions and collaborative projects with teams at the University of Tokyo and the National Institute of Polar Research in Japan, as well as colleagues at Université Laval and the Centre d'études nordiques, with further work and collaborations continuing today.</p>
-              </li>
+          <div class="news-card">
+            <h2 id="news-heading">News</h2>
+            <div class="news-scroll" tabindex="0" role="region" aria-label="News announcements" aria-describedby="news-scroll-help">
+              <p id="news-scroll-help" class="visually-hidden">Scroll within this panel to read more announcements. You can also focus this panel and use the arrow keys.</p>
 
-              <li>
-                <div class="when">2024, University of Illinois Urbana-Champaign</div>
-                <h3>Ph.D. Deep learning for pollen morphology and phylogenetic inference</h3>
-                <div class="where">Punyasena Lab, Department of Plant Biology, School of Integrative Biology</div>
-                <p>My doctoral research developed evolutionarily aware neural networks that extract phylogenetically and ecologically meaningful information from pollen morphology. Combining superresolution imaging with deep learning, I built methods that bridge molecular phylogenetics and morphological analysis, making it possible to place unknown or extinct plant morphotypes onto reference phylogenies from morphology alone, detect cryptic speciation and extinction, and trace adaptations that arose in plant populations over evolutionary time. The same imaging and image-processing methods allowed me to reconstruct changes in grassland diversity and photosynthetic composition over tens of thousands of years in East Africa. A major focus of this work was the evolution of the Podocarpaceae, one of the most remarkable and diverse conifer families. This includes the diversification of the clade, its migrations as continents drifted and the planet's geography was reshaped, and the adaptations that emerged under changing environmental conditions. Reconstructing that history depends on robust molecular phylogenies, a well-resolved fossil record, and, most importantly, tools that can connect the two and rigorously analyze very subtle phenotypic variation. This work grew from a close collaboration with the Smithsonian Tropical Research Institute (STRI), which continues today.</p>
-              </li>
+              <article class="news-item">
+                <h3>Talk at the <a href="https://www.instagram.com/p/DgP_x0glLsM/" target="_blank" rel="noopener noreferrer">Smithsonian Tropical Research Institute</a></h3>
+                <p>I’ll be giving a talk in the Tupper Seminar series at the Smithsonian Tropical Research Institute in Panama City, Panamá, on <time datetime="2026-12-01">Tuesday, December 1, 2026</time>.</p>
+              </article>
 
-              <li>
-                <div class="when">2025 – present, Smithsonian Institution</div>
-                <h3>Postdoctoral Fellow: Machine learning and biodiversity informatics for macroecology</h3>
-                <div class="where">Chief Data and AI Office, Office of Digital &amp; Innovation, Washington, D.C.</div>
-                <p>Currently, at the Smithsonian, I work at the interface of ecology, evolution, and biodiversity informatics. A few questions sparked many of the ideas behind this project: why are conifers so much more widespread in North America than in South America, under what conditions do South American conifers succeed beyond expectation, and where along this range are conifer distributions and their traits driven by stochastic versus deterministic processes? To address these, I develop new methods, principally using large language models, to extract anatomical, physiological, and genomic characteristics from conifer species worldwide, and integrate them with forest-plot data to model trait-environment relationships. This work builds new ways to extract trait and diversity data and reveals hidden correlations among anatomical and physiological traits, genomic architecture, and the environment. Most importantly, it lets us address open questions in ecology and evolution: the role of stochasticity versus determinism in shaping where species and their traits occur, and how much particular traits matter for a species' ability to establish in a given environment. The project focuses largely on conifers worldwide, but the methods generalize across the tree of life, with ongoing collaborations extending this work to other clades.</p>
-              </li>
+              <article class="news-item">
+                <h3>Talk at the <a href="https://events.uchicago.edu/event/273619-geo-sci-seminar-marc-elie-adaime-smithsonian-institut" target="_blank" rel="noopener noreferrer">University of Chicago</a></h3>
+                <p>I’ll be giving a talk in the Department of the Geophysical Sciences at the University of Chicago on <time datetime="2026-10-23">Friday, October 23, 2026</time>.</p>
+              </article>
 
-              <li>
-                <div class="when">From January 2027, American University of Beirut</div>
-                <h3>Assistant Professor, Bioinformatics &amp; Computational Biology</h3>
-                <div class="where">Department of Biology, Faculty of Arts and Sciences</div>
-                <p>In my incoming faculty position, I will build a research program that extends many of the methods I have developed to the biodiversity of Lebanon and the eastern Mediterranean. The program will focus primarily on plant diversity, while expanding to fungi and animal groups through collaborations. I aim to understand why endemic and regional species occur under particular environmental conditions, how their traits have evolved, what evolutionary processes have shaped those traits, and how lineages are related, using molecular data to resolve their phylogenetic relationships. More broadly, I plan to combine molecular, phenotypic, and environmental data to reconstruct trait evolution and test how environmental pressures, genomic change, and lineage history have shaped biodiversity across the region. I also aim to develop new methods, including deep-learning approaches, for estimating phylogenies, quantifying phylogenetic uncertainty, and reconstructing ancestral sequences and traits.</p>
-              </li>
-            </ul>
-            <div class="field-photos">
-              <img src="Figures_webpage/IMG_20220716_120240_Bokeh.jpg" alt="Field photo" style="margin-right: 1.8rem">
-              <img src="Figures_webpage/IMG_20220726_165034.jpg" alt="Field photo" style="margin-left: 1.8rem">
-              <img src="Figures_webpage/IMG_3966.jpg" alt="Field photo" style="margin-right: 1.8rem">
-              <img src="Figures_webpage/IMG_20220726_153002.jpg" alt="Field photo" style="margin-left: 1.8rem">
-              <img
-                src="Figures_webpage/60B17C0E-4DAD-4A9C-B9BA-9B96A681A81B.JPG"
-                alt="Field photo"
-                style="margin-right: 1.8rem"
-              >
-              <img src="Figures_webpage/IMG_3840.jpg" alt="Field photo" style="margin-left: 1.8rem">
-              <img
-                src="Figures_webpage/66EF75B3-FE90-44A8-B7BD-5C60AAC60E52.JPG"
-                alt="Field photo"
-                style="margin-right: 1.8rem"
-              >
+              <article class="news-item">
+                <h3>Our paper is now published in <a href="https://www.pnas.org/doi/abs/10.1073/pnas.2607372123" target="_blank" rel="noopener noreferrer"><em>PNAS</em></a>!</h3>
+                <p>It’s also covered by the <a href="https://news.illinois.edu/pollen-study-reveals-the-hidden-history-of-grasses/" target="_blank" rel="noopener noreferrer">U. of I. News Bureau</a> and the <a href="https://www.igb.illinois.edu/article/pollen-study-reveals-hidden-history-grasses" target="_blank" rel="noopener noreferrer">Carl R. Woese Institute for Genomic Biology</a>, where a big part of this work was completed.</p>
+              </article>
+
+              <article class="news-item">
+                <h3>New paper in <a href="https://nsojournals.onlinelibrary.wiley.com/doi/10.1002/oik.11817" target="_blank" rel="noopener noreferrer"><em>Oikos</em></a></h3>
+                <p>This work comes from our field expedition to Ellesmere Island in the Canadian High Arctic.</p>
+              </article>
             </div>
           </div>
         </div>
@@ -110,77 +77,92 @@
 
       <section class="section">
         <div class="wrap">
-          <div class="grid cols-2 threads-grid" style="margin-top: 1.8rem; align-items: center">
-            <div class="prose">
-              <h3 style="font-weight: 600; font-size: 1.5rem; margin: .4rem 0 .7rem">Evolution and adaptation across deep time</h3>
-              <p>I use trait analysis, molecular phylogenetics, and simulations of character evolution to understand how particular traits emerged and why they persisted. Conifers have been a recurring focus of this work, from testing whether pollen-wall thickness in living podocarps is associated with solar radiation, raising the hypothesis that thicker walls may have evolved gradually under higher UV-B exposure to better protect the DNA within the pollen grain, to the puzzling question of why fleshy cones appear to have evolved repeatedly in the group. By studying traits such as these, I can ask whether they arose primarily through adaptation to changing environments, were shaped by inherited developmental or phylogenetic constraints, or reflect a more complex interplay among selection, lineage history, and chance events. I address these questions by combining phylogenetic comparative methods with anatomical, physiological, and genomic data.</p>
+          <div class="grid about-grid">
+            <div>
+              <p class="section-label">About</p>
+              <div class="prose">
+                <p class="lead">My research combines phylogenetics, image analysis, evolutionary theory, and paleoecology. I study how the diversity of key plant lineages changes through time, how their traits evolve, and which environmental factors drive major shifts in that diversity. To do so, I work with (often) incomplete biological evidence found in molecular sequences, subtle phenotypic variation in living and fossil organisms, and the complex morphologies of their structures.</p>
+                <p class="lead">I trained first in Quaternary paleoecology in Québec, where I studied the postglacial history of the Fury and Hecla Strait region (a key area in the Arctic where Atlantic and Pacific waters reconnected after deglaciation). I collected sediment cores from lakes on the Melville Peninsula, south of northwestern Baffin Island, and analyzed diatom assemblages and geochemical proxies to reconstruct how landscapes and environments changed since the last ice age. These records provided the first chronology of glacial retreat in the region. During my doctoral work at the University of Illinois Urbana-Champaign, I developed phylogeny-aware neural networks that extract evolutionarily and ecologically meaningful signal from pollen morphology, in lineages with visually indistinguishable pollen. This enabled the placement of unknown specimens within reference phylogenetic trees, the identification of extinct lineages, and the detection of adaptations to environmental stress that arose over evolutionary time. Currently, at the Smithsonian, I combine forest-plot data with machine learning models that automate the extraction of anatomical traits and genomic properties, working to understand why certain plant lineages succeed in some regions but not others, and how their traits shape their ability to establish in particular climates.</p>
+              </div>
             </div>
 
-            <figure class="plate bleed-right" style="border: none; background: transparent; margin-right: -5rem">
-              <img
-                src="Figures_webpage/Conifer_cones.png"
-                alt="Fleshy cones in Podocarpaceae"
-                style="width: 100%; height: auto; display: block; border-radius: 4px"
-              >
-              <figcaption style="color: var(--muted); margin-top: .7rem">Conifer seed cones vary widely in form, and some lineages have independently evolved a fleshy structure that makes the cone resemble a fruit. Improved seed dispersal likely plays a role, perhaps linked to the diversification of birds and other vertebrate dispersers, but the full picture is more complex. Answering it means examining cone development and architecture, natural selection, the fossil record of conifer families, and the underlying genomic changes that may have facilitated the diversification of the trait, as well as running character evolution simulations that test how it could have arisen.</figcaption>
+            <figure class="plate about-core">
+              <img src="Figures_webpage/E3F15C0B-B08D-48F5-A7C0-5E23C1D856FC.JPG" alt="Lake sediment core from Lac Mégantic">
+              <figcaption>Coring on a foggy day in the middle of a frozen Lac Mégantic. These sediment archives preserve biological traces of past life, from environmental DNA (eDNA) to remains of plants, animals, diatoms, and cyanobacteria. They offer an exceptional natural laboratory for testing ecological and evolutionary hypotheses, from population change through time to shifts in biodiversity, and for comparing observed long-term biological change with predictions from computational models. Lac Mégantic, Québec, February 2016</figcaption>
             </figure>
           </div>
 
-          <div class="grid threads-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 2.5rem; align-items: center">
-            <figure class="plate bleed-left" style="order: -1; border: none; background: transparent; margin-left: -5rem">
-              <img
-                src="Figures_webpage/Figure_Ecology_theme.png"
-                alt="Reconstructed grassland diversity and C4 composition at Lake Rutundu over 25,000 years"
-                style="width: 100%; max-width: none; height: auto; display: block; border-radius: 4px"
-              >
-              <figcaption class="cap-wide" style="color: var(--muted); margin-top: .7rem">Reconstructed changes in Poaceae diversity and C<sub>4</sub> composition around Lake Rutundu on Mount Kenya over the past 25,000 years. Grass pollen is abundant in sediment records but notoriously difficult to distinguish because grains from different species often look nearly identical under the microscope, while more diagnostic plant remains are usually much rarer. Using superresolution pollen images and our deep-learning model, we were able for the first time to reconstruct both grass diversity and photosynthetic pathway composition from morphology alone, without relying on ancient DNA, chemical analyses, or the identification of larger plant remains. We then tested how those changes were associated with climate and fire from the last ice age into the Holocene.</figcaption>
-            </figure>
-            <div class="prose">
-              <h3 style="font-weight: 600; font-size: 1.5rem; margin: .4rem 0 .7rem">Ecological and environmental change</h3>
-              <p>A key theme in my research is how ecosystems respond to environmental change over long timescales, across environments ranging from the High Arctic to tropical grasslands. I use biological remains preserved in sediments, such as phytoplankton and pollen grains, together with environmental DNA and geochemistry, to reconstruct changes in biodiversity, vegetation, community composition, and physiological composition. One interesting focus of my research, for example, has been to reconstruct shifts in the relative abundance of plants that use different photosynthetic pathways (C<sub>3</sub> or C<sub>4</sub>), two alternative strategies for fixing carbon, and examine how those shifts reflect changes in local environmental conditions. Across these systems, relatively small biological shifts can reveal much larger changes in the surrounding environment and climate.</p>
-            </div>
-          </div>
-
-          <div class="grid cols-2" style="margin-top: 2.5rem; align-items: center">
-            <div class="prose">
-              <h3 style="font-weight: 600; font-size: 1.5rem; margin: .4rem 0 .7rem">New computational methods for unresolved questions in evolution and ecology</h3>
-              <p>Both types of questions depend on measuring variation that is often too subtle to capture directly. I develop statistical and computational methods, including signal processing and deep learning applied to superresolution imaging, that turn complex structures such as pollen, leaves, or cones into quantitative representations of fine phenotypic variation and integrate these patterns with molecular and phylogenetic information. These representations can then be used in very different ways: to infer phylogenetic placement, detect cryptic speciation and extinction events, reconstruct adaptations over evolutionary timescales, or quantify diversity in ecological communities where species cannot be distinguished reliably by eye. A particularly powerful aspect of this approach is that the same techniques and algorithms can be adapted to questions in both evolution and ecology, even though they operate over very different timescales and rely on different biological assumptions.</p>
-            </div>
-
-            <figure class="plate" style="border: none; background: transparent">
-              <img
-                src="Figures_webpage/Pollen_Image_Sivaguru_Mander.jpg"
-                alt="Superresolution images of pollen grains from Croton hirtus, Mabea occidentalis, and Agropyron repens (Luke Mander and Mayandi Sivaguru)"
-                style="width: 100%; height: auto; display: block; border-radius: 4px"
-              >
-              <figcaption style="color: var(--muted); margin-top: .7rem">Superresolution images of pollen from <em>Croton hirtus</em>, <em>Mabea occidentalis</em>, and <em>Agropyron repens</em>. Images by Luke Mander and Mayandi Sivaguru, Carl R. Woese Institute for Genomic Biology.</figcaption>
-            </figure>
-          </div>
+          <figure class="plate phylogeny">
+            <img src="Figures_webpage/Phylogenetic_placement_figure.png" alt="Method linking DNA sequence data, superresolution pollen imaging, and neural networks to place species in a time-calibrated Podocarpus phylogeny">
+            <figcaption>A method we developed to place unknown species in a molecular phylogeny from morphology alone. The reference phylogeny we use is inferred from DNA sequence alignments (A); superresolution microscopy captures the shape, texture, and internal structure of pollen grains (B); and neural networks (C), guided by phylogenetic distances, learn representations of that morphology to place unknown, potentially extinct species within the reference phylogeny (D). The approach generalizes to other organisms with evolutionarily meaningful morphology.</figcaption>
+          </figure>
         </div>
       </section>
 
       <section class="section alt">
         <div class="wrap">
-          <h2>Research areas</h2>
-          <ul class="research-areas">
-            <li>Plant evolution and systematics</li>
-            <li>Phylogenetics and trait evolution</li>
-            <li>Paleoecology, paleobotany, and palynology</li>
-            <li>Computational biology and bioinformatics</li>
-            <li>Biodiversity informatics</li>
-            <li>Machine learning and computer vision</li>
-          </ul>
+          <p class="section-label">Current research</p>
+          <h2>Research questions</h2>
+          <p class="lead">A few questions that drive my current work: how can we trace the way lineages evolve and adapt over time when phenotypic variation is almost impossible to detect by eye, and how can we quantify shifts in the diversity of ecological communities when species are difficult to tell apart, together with the computational approaches that make it possible to answer both questions.</p>
+
+          <div class="grid research-cards">
+            <article class="card">
+              <img src="Figures_webpage/IMG_9360.JPG" alt="Time-calibrated phylogeny of Podocarpus">
+              <span class="topic">Evolutionary change</span>
+              <h3>Evolution and adaptation across deep time</h3>
+              <p>Why do lineages evolve particular traits, and how do those traits change as environments shift? One example comes from our work on <em>Podocarpus</em>. In a <a href="https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.70250" target="_blank" rel="noopener noreferrer">recent study</a>, we used fossil pollen to help reconstruct how the climatic preferences of this lineage changed through time. We first placed extinct pollen types within a reference molecular phylogeny of <em>Podocarpus</em> (see Leslie et al., 2018 and Khan et al., 2023), built from chloroplast and nuclear DNA, using a <a href="https://academic.oup.com/pnasnexus/article/3/1/pgad419/7471798" target="_blank" rel="noopener noreferrer">method we developed</a> to infer evolutionary relationships from morphology. We then estimated the temperatures in which these extinct plants lived and used that information to improve reconstructions of ancestral climate tolerance. This is important because ancestral states, whether they involve traits or sequences, can be highly uncertain when they are inferred only from living species. Fossils provide additional information from the past that can help constrain those reconstructions. In our case, the results suggest that early <em>Podocarpus</em> lineages were adapted to warm climates, while tolerance of cooler conditions evolved independently several times. More broadly, this work shows how fossils can help clarify when lineages entered new environments and how their traits changed as climates shifted. I also study trait evolution through other characters, including cone anatomy, to explore how adaptation, inherited constraints, lineage history, and chance shape the trajectories evolution can take.</p>
+            </article>
+
+            <article class="card">
+              <img src="Figures_webpage/WHL_Sediment_Core.png" alt="Ward Hunt Lake sediment core">
+              <span class="topic">Ecological change</span>
+              <h3>Ecosystems and environmental change</h3>
+              <p>How do ecosystems reorganize as their environment changes? I have explored this question across very different systems, from polar environments to tropical ecosystems, where similar ecological responses can be studied with very different records. One example comes from ongoing work at Ward Hunt Lake, North America's northernmost lake. Its sediments record a long transition from glacial and anoxic conditions to a more oxygenated and biologically productive lake, including the appearance of persistent cyanobacterial mats and, later, increasingly diverse diatom assemblages. These biological changes help us understand how even extremely cold and ice-covered ecosystems respond to shifts in light, oxygen, ice cover, and climate over thousands of years. This work is part of a broader set of projects in which I combine traditional taxonomic identification of microorganisms and plant remains with environmental DNA (eDNA), and other biological and environmental records to reconstruct past communities and track ecological change through time. I remain involved in studies across sites in the Arctic and tropics that preserve remarkable evidence of how biodiversity varies across space and changes over time.</p>
+            </article>
+
+            <article class="card">
+              <img src="Figures_webpage/Fig_1_Updated_Flowchart_Pipeline_Final_Webpage_MEA_Index.png" alt="Pollen imaging and analysis">
+              <span class="topic">Methods</span>
+              <h3>New methods for open challenges in ecology &amp; evolution</h3>
+              <p>Many questions in ecology and evolution are limited by variation that is too subtle to recognize reliably with traditional methods. One example is a <a href="https://academic.oup.com/pnasnexus/article/3/1/pgad419/7471798" target="_blank" rel="noopener noreferrer">deep learning pipeline we developed</a> to connect complex pollen morphology with molecular phylogenies. The models learn fine differences in shape, internal structure, and texture from superresolution images, then use those differences in their evolutionary context to identify unknown taxa and estimate where they belong in a reference phylogeny. More broadly, I develop methods for measuring biodiversity when species cannot be identified easily or when important phenotypic differences are almost invisible. The same problem appears at very different timescales, whether it involves tracking ecological change over decades or detecting rapid, cryptic diversification of lineages over millions of years. I am also interested in methods that better connect phenotypic and molecular data, improve phylogenetic estimation, quantify how uncertain inferred evolutionary relationships are, and reconstruct ancestral traits and sequences from incomplete data. This work naturally brings together biology, computer science, and mathematics to develop new algorithms and models for questions that existing methods cannot resolve.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="grid approach">
+            <div>
+              <p class="section-label">Approach</p>
+              <h2>From field data collection to modeling complex biological systems</h2>
+              <div class="prose">
+                <p>My work runs from collecting data in the field to analyzing complex biological data, both morphological and molecular, using established techniques alongside the new statistical and computational methods we develop.</p>
+                <p>Beginning January 2027, I join the American University of Beirut (AUB) as Assistant Professor of Bioinformatics and Computational Biology, extending this program to the biodiversity of Lebanon and the eastern Mediterranean. My research at AUB will also include developing statistical and computational approaches for phylogenetic inference, trait and sequence analysis, and biodiversity quantification. I will maintain ongoing collaborations with colleagues at the Smithsonian, UIUC, and Université Laval's Centre d'études nordiques, alongside other partners, through research projects and fieldwork.</p>
+              </div>
+
+              <div class="btn-row">
+                <a class="btn btn-primary" href="cv.html">Short CV</a>
+                <a class="btn contact-link" href="contact.html">Contact</a>
+              </div>
+            </div>
+
+            <figure class="plate">
+              <img src="Figures_webpage/IMG_20220724_194312.jpg" alt="Field sampling in the Canadian High Arctic">
+              <figcaption>Field sampling in northwestern Ellesmere Island (Nunavut), Canadian High Arctic, July 2022</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="foot">
+      <div class="footer-inner">
         <div class="brand">
           <b>Marc-Élie Adaime, Ph.D.</b>
-          <span class="fmono">Smithsonian Institution</span>
+          <span>Smithsonian Institution</span>
         </div>
-        <div class="fmono footer-links">
+        <div class="footer-links">
           <a href="mailto:meadaime@gmail.com">meadaime@gmail.com</a>
           <a href="https://github.com/marc-elie-adaime">GitHub</a>
         </div>
@@ -191,12 +173,10 @@
       const toggle = document.querySelector('.nav-toggle');
       const menu = document.getElementById('menu');
 
-      if (toggle && menu) {
-        toggle.addEventListener('click', () => {
-          const open = menu.classList.toggle('open');
-          toggle.setAttribute('aria-expanded', String(open));
-        });
-      }
+      toggle.addEventListener('click', () => {
+        const open = menu.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
     </script>
   </body>
 </html>
